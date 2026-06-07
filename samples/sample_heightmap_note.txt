@@ -1,0 +1,5 @@
+Create a quick grayscale heightmap for testing with:
+
+python scripts\make_sample_heightmap.py
+
+Then import samples\heightmap.png in CamForge and generate the default Heightmap Relief operation.
